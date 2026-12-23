@@ -6,9 +6,9 @@ I am an IoT graduate and a master's student in data science and AI at Jadara Uni
 
 ## Research
 
-<a href="https://github.com/oabuabbas/FedTwin-IoV-Irbid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/irbid-map-dark.svg"><img src="assets/irbid-map-light.svg" width="100%" alt="Main roads of Irbid, shaded by simulated traffic. Map data © OpenStreetMap contributors."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/irbid-map-dark.svg"><img src="assets/irbid-map-light.svg" width="100%" alt="Main roads of Irbid, shaded by simulated traffic. Map data © OpenStreetMap contributors."></picture>
 
-**[FedTwin-IoV](https://github.com/oabuabbas/FedTwin-IoV-Irbid)** forecasts traffic in Irbid, including districts with little local history.
+**FedTwin-IoV** forecasts traffic in Irbid, including districts with little local history.
 
 - A digital twin of the city's main roads in Eclipse SUMO, calibrated against TomTom speed profiles
 - A federated model in PyTorch, where each district trains on its own records
