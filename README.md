@@ -28,10 +28,10 @@ Forecasts gas risk at home and explains each alert in Arabic and English. I led 
 <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/aeris">Case study</a> · <a href="https://www.youtube.com/watch?v=m-rs7oknYZ4">Video</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/petraguide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-petraguide-dark.webp"><img src="assets/card-petraguide-light.webp" width="100%" alt="PetraGuide tracked robot with a camera"></picture></a><br><br>
+<a href="https://oabuabbas.github.io/petraguide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-petraguide-dark.webp"><img src="assets/card-petraguide-light.webp" width="100%" alt="PetraGuide tracked robot with a camera"></picture></a><br><br>
 <b>PetraGuide 2076</b><br>
 A prototype robot that recognises landmarks and answers visitors' questions. I worked on the AI and the documentation in team UNIMATE.<br><br>
-<a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/petraguide">Case study</a>
+<a href="https://oabuabbas.github.io/petraguide/">Project page</a> · <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/petraguide">Case study</a>
 </td>
 </tr>
 <tr>
