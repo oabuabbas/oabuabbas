@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-header-dark.png"><img src="assets/github-header-light.png" width="100%" alt="Omar Abu Abbass, IoT and AIoT Specialist. Embedded systems, applied AI and software."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Omar Abu Abbass, IoT and AIoT Specialist. Embedded systems, applied AI and software."></picture>
 
 I am an IoT graduate and a master's student in data science and AI at Jadara University in Irbid, Jordan. I work with sensor and city data, and I build software that explains its results in plain words, in Arabic and English.
 
@@ -6,7 +6,7 @@ I am an IoT graduate and a master's student in data science and AI at Jadara Uni
 
 ## Research
 
-<a href="https://github.com/oabuabbas/FedTwin-IoV-Irbid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/irbid-map-dark.png"><img src="assets/irbid-map-light.png" width="100%" alt="Main roads of Irbid, shaded by simulated traffic. Map data © OpenStreetMap contributors."></picture></a>
+<a href="https://github.com/oabuabbas/FedTwin-IoV-Irbid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/irbid-map-dark.svg"><img src="assets/irbid-map-light.svg" width="100%" alt="Main roads of Irbid, shaded by simulated traffic. Map data © OpenStreetMap contributors."></picture></a>
 
 **[FedTwin-IoV](https://github.com/oabuabbas/FedTwin-IoV-Irbid)** forecasts traffic in Irbid, including districts with little local history.
 
@@ -22,13 +22,13 @@ I am an IoT graduate and a master's student in data science and AI at Jadara Uni
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/aeris"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aeris-dark.jpg"><img src="assets/card-aeris-light.jpg" width="100%" alt="AERIS app showing a danger alert"></picture></a><br><br>
+<a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/aeris"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aeris-dark.webp"><img src="assets/card-aeris-light.webp" width="100%" alt="AERIS app showing a danger alert"></picture></a><br><br>
 <b>AERIS</b><br>
 Forecasts gas risk at home and explains each alert in Arabic and English. I led the four-person graduation team, graded 96/100.<br><br>
 <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/aeris">Case study</a> · <a href="https://www.youtube.com/watch?v=m-rs7oknYZ4">Video</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/petraguide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-petraguide-dark.jpg"><img src="assets/card-petraguide-light.jpg" width="100%" alt="PetraGuide tracked robot with a camera"></picture></a><br><br>
+<a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/petraguide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-petraguide-dark.webp"><img src="assets/card-petraguide-light.webp" width="100%" alt="PetraGuide tracked robot with a camera"></picture></a><br><br>
 <b>PetraGuide 2076</b><br>
 A prototype robot that recognises landmarks and answers visitors' questions. I worked on the AI and the documentation in team UNIMATE.<br><br>
 <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/petraguide">Case study</a>
@@ -36,13 +36,13 @@ A prototype robot that recognises landmarks and answers visitors' questions. I w
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://play.google.com/store/apps/details?id=com.sater.studiochairman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apps-dark.jpg"><img src="assets/card-apps-light.jpg" width="100%" alt="Store images of Studio Chairman, TAM, KHAMEN and ZILL"></picture></a><br><br>
+<a href="https://play.google.com/store/apps/details?id=com.sater.studiochairman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apps-dark.webp"><img src="assets/card-apps-light.webp" width="100%" alt="Store images of Studio Chairman, TAM, KHAMEN and ZILL"></picture></a><br><br>
 <b>Android apps and games</b><br>
 Six products on Google Play that I designed, built and published.<br><br>
 <a href="https://play.google.com/store/apps/details?id=com.sater.studiochairman">Studio Chairman</a> · <a href="https://play.google.com/store/apps/details?id=com.behindthebadge.game">BTB</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.tam_app">TAM</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.khamen.khamen_codes">KHAMEN</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.zill">ZILL</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.findthespy">Find the Spy</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://oabuabbas.github.io/secretariat-notes/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-notes-dark.jpg"><img src="assets/card-notes-light.jpg" width="100%" alt="Rough meeting notes beside a clean summary"></picture></a><br><br>
+<a href="https://oabuabbas.github.io/secretariat-notes/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-notes-dark.webp"><img src="assets/card-notes-light.webp" width="100%" alt="Rough meeting notes beside a clean summary"></picture></a><br><br>
 <b>Secretariat Notes</b><br>
 A Claude skill that writes up meetings and drafts bulletins, with a check for personal data before anything is shared.<br><br>
 <a href="https://oabuabbas.github.io/secretariat-notes/">Demo</a> · <a href="https://github.com/oabuabbas/secretariat-notes">Examples</a>
@@ -62,3 +62,5 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 - First in the Proctor category of IEEEXtreme 20.0, out of 1,310 entries (2026)
 - On-site finalist with AERIS at the 13th National Technology Parade, Jordan (2026)
 - IEEE Region 8 Humanitarian Technologies Student Ambassador (2026)
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-line-dark.svg"><img src="assets/signal-line-light.svg" width="100%" alt=""></picture>
