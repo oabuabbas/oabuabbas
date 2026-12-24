@@ -37,6 +37,8 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 </tr>
 </table>
 
+**Full-stack web:** [OSTA](https://oabuabbas.github.io/osta/), a home services marketplace in Arabic and English (2026).
+
 **Earlier build:** [EnviroBot Explorer](https://oabuabbas.github.io/envirobot/), a small rover that reads gas, temperature and motion (2025).
 
 **For IEEE students:** [RAS Innovation Platform](https://oabuabbas.github.io/ras-innovation-platform/), certificates, event posts and competitions in one place (2025 – 2026).
