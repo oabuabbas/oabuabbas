@@ -2,8 +2,6 @@
 
 I graduated first in my IoT class at Jadara University in Irbid, Jordan, and I am now a master's student in data science and AI there. I build connected devices, forecasting models and apps that explain their results in plain words, in Arabic and English.
 
-**Open to roles in IoT, data and software.**
-
 **[Portfolio](https://portfolio-omar-abuabbass.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/omarabuabbass)** · **[ORCID](https://orcid.org/0009-0006-9438-1466)**
 
 ## Projects
