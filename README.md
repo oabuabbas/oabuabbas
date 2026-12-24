@@ -12,21 +12,57 @@ I am an IoT graduate and a master's student in data science and AI at Jadara Uni
 <a href="https://oabuabbas.github.io/aeris/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aeris-dark.webp"><img src="assets/card-aeris-light.webp" width="100%" alt="AERIS app showing a danger alert"></picture></a><br><br>
 <b>AERIS</b><br>
 Follows the trend of gas readings at home to warn earlier, and explains why in Arabic and English. I led the four-person graduation team, graded 96/100.<br><br>
-<a href="https://oabuabbas.github.io/aeris/">Live demo</a> · <a href="https://github.com/oabuabbas/aeris">Details</a> · <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/aeris">Case study</a> · <a href="https://oabuabbas.github.io/aegis-argus/">Earlier steps: AEGIS and ARGUS</a>
+<a href="https://oabuabbas.github.io/aeris/">Live demo</a> · <a href="https://github.com/oabuabbas/aeris">Details</a> · <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/aeris">Case study</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://oabuabbas.github.io/petraguide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-petraguide-dark.webp"><img src="assets/card-petraguide-light.webp" width="100%" alt="PetraGuide tracked robot with a camera"></picture></a><br><br>
 <b>PetraGuide 2076</b><br>
 A prototype robot that recognises landmarks and answers visitors' questions. I worked on the AI and the documentation in team UNIMATE.<br><br>
-<a href="https://oabuabbas.github.io/petraguide/">Project page</a> · <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/petraguide">Case study</a>
+<a href="https://oabuabbas.github.io/petraguide/">Project page</a> · <a href="https://github.com/oabuabbas/petraguide">Details</a> · <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/petraguide">Case study</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://play.google.com/store/apps/details?id=com.sater.studiochairman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-products-dark.webp"><img src="assets/card-products-light.webp" width="100%" alt="Store images of Studio Chairman, Behind the Badge, Find the Spy, TAM, KHAMEN and ZILL"></picture></a><br><br>
+<b>Android apps and games</b><br>
+Six products on Google Play that I designed, built and published.<br><br>
+<a href="https://play.google.com/store/apps/details?id=com.sater.studiochairman">Studio Chairman</a> · <a href="https://play.google.com/store/apps/details?id=com.behindthebadge.game">BTB</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.findthespy">Find the Spy</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.tam_app">TAM</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.khamen.khamen_codes">KHAMEN</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.zill">ZILL</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://play.google.com/store/apps/details?id=com.sater.studiochairman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apps-dark.webp"><img src="assets/card-apps-light.webp" width="100%" alt="Store images of Studio Chairman, TAM, KHAMEN and ZILL"></picture></a><br><br>
-<b>Android apps and games</b><br>
-Six products on Google Play that I designed, built and published.<br><br>
-<a href="https://play.google.com/store/apps/details?id=com.sater.studiochairman">Studio Chairman</a> · <a href="https://play.google.com/store/apps/details?id=com.behindthebadge.game">BTB</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.tam_app">TAM</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.khamen.khamen_codes">KHAMEN</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.zill">ZILL</a> · <a href="https://play.google.com/store/apps/details?id=com.sater.findthespy">Find the Spy</a>
+<a href="https://oabuabbas.github.io/osta/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-osta-dark.webp"><img src="assets/card-osta-light.webp" width="100%" alt="OSTA home page: find trusted home service providers in seconds"></picture></a><br><br>
+<b>OSTA</b><br>
+A home services marketplace in Arabic and English, with separate tools for customers, providers and administrators. Built with Next.js and MongoDB.<br><br>
+<a href="https://oabuabbas.github.io/osta/">Live demo</a> · <a href="https://github.com/oabuabbas/osta">Details</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://oabuabbas.github.io/ras-innovation-platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ras-dark.webp"><img src="assets/card-ras-light.webp" width="100%" alt="RAS Innovation Platform home page with its robot rabbit"></picture></a><br><br>
+<b>RAS Innovation Platform</b><br>
+Certificates that anyone can verify, event posts and competitions, built for the IEEE student chapter at Jadara University.<br><br>
+<a href="https://oabuabbas.github.io/ras-innovation-platform/">Live demo</a> · <a href="https://github.com/oabuabbas/ras-innovation-platform">Details</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://oabuabbas.github.io/odoo-erp-cases/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-odoo-dark.webp"><img src="assets/card-odoo-light.webp" width="100%" alt="Odoo manufacturing order with three finished work steps"></picture></a><br><br>
+<b>Odoo ERP</b><br>
+Six business cases in a training environment, from gathering requirements to a working setup.<br><br>
+<a href="https://oabuabbas.github.io/odoo-erp-cases/">Live demo</a> · <a href="https://github.com/oabuabbas/odoo-erp-cases">Details</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://oabuabbas.github.io/aegis-argus/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aegis-dark.webp"><img src="assets/card-aegis-light.webp" width="100%" alt="The AEGIS prototype with its red light matrix during an alarm"></picture></a><br><br>
+<b>AEGIS and ARGUS</b><br>
+The two gas alarms that came before AERIS: one works alone on an Arduino, the other also tells your phone.<br><br>
+<a href="https://oabuabbas.github.io/aegis-argus/">Live demo</a> · <a href="https://github.com/oabuabbas/aegis-argus">Details</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://oabuabbas.github.io/envirobot/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-envirobot-dark.webp"><img src="assets/card-envirobot-light.webp" width="100%" alt="The EnviroBot rover from below, with four yellow motors"></picture></a><br><br>
+<b>EnviroBot Explorer</b><br>
+A four-wheel rover that reads gas, temperature and motion, and finds its way around obstacles.<br><br>
+<a href="https://oabuabbas.github.io/envirobot/">Live demo</a> · <a href="https://github.com/oabuabbas/envirobot">Details</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://oabuabbas.github.io/secretariat-notes/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-notes-dark.webp"><img src="assets/card-notes-light.webp" width="100%" alt="Rough meeting notes beside a clean summary"></picture></a><br><br>
@@ -36,14 +72,6 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 </td>
 </tr>
 </table>
-
-**Full-stack web:** [OSTA](https://oabuabbas.github.io/osta/), a home services marketplace in Arabic and English (2026).
-
-**Business systems:** [Odoo ERP](https://oabuabbas.github.io/odoo-erp-cases/), six business cases in a training environment (2026).
-
-**Earlier build:** [EnviroBot Explorer](https://oabuabbas.github.io/envirobot/), a small rover that reads gas, temperature and motion (2025).
-
-**For IEEE students:** [RAS Innovation Platform](https://oabuabbas.github.io/ras-innovation-platform/), certificates, event posts and competitions in one place (2025 – 2026).
 
 ## Tools
 
