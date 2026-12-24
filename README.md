@@ -39,6 +39,8 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 
 **Earlier build:** [EnviroBot Explorer](https://oabuabbas.github.io/envirobot/), a small rover that reads gas, temperature and motion (2025).
 
+**For IEEE students:** [RAS Innovation Platform](https://oabuabbas.github.io/ras-innovation-platform/), certificates, event posts and competitions in one place (2025 – 2026).
+
 ## Tools
 
 - **Data and AI:** Python, PyTorch, TensorFlow, scikit-learn, pandas
