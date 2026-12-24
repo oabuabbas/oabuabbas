@@ -25,7 +25,7 @@ I am an IoT graduate and a master's student in data science and AI at Jadara Uni
 <a href="https://oabuabbas.github.io/aeris/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aeris-dark.webp"><img src="assets/card-aeris-light.webp" width="100%" alt="AERIS app showing a danger alert"></picture></a><br><br>
 <b>AERIS</b><br>
 Follows the trend of gas readings at home to warn earlier, and explains why in Arabic and English. I led the four-person graduation team, graded 96/100.<br><br>
-<a href="https://oabuabbas.github.io/aeris/">Live demo</a> · <a href="https://github.com/oabuabbas/aeris">Details</a> · <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/aeris">Case study</a>
+<a href="https://oabuabbas.github.io/aeris/">Live demo</a> · <a href="https://github.com/oabuabbas/aeris">Details</a> · <a href="https://portfolio-omar-abuabbass.vercel.app/case-studies/aeris">Case study</a> · <a href="https://oabuabbas.github.io/aegis-argus/">Earlier steps: AEGIS and ARGUS</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://oabuabbas.github.io/petraguide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-petraguide-dark.webp"><img src="assets/card-petraguide-light.webp" width="100%" alt="PetraGuide tracked robot with a camera"></picture></a><br><br>
