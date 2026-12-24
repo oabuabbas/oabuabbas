@@ -1,6 +1,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Omar Abu Abbass, IoT and AIoT Specialist. Embedded systems, applied AI and software."></picture>
 
-I am an IoT graduate and a master's student in data science and AI at Jadara University in Irbid, Jordan. I work with sensor and city data, and I build software that explains its results in plain words, in Arabic and English.
+I graduated first in my IoT class at Jadara University in Irbid, Jordan, and I am now a master's student in data science and AI there. I build connected devices, forecasting models and apps that explain their results in plain words, in Arabic and English.
+
+**Open to roles in IoT, data and software.**
 
 **[Portfolio](https://portfolio-omar-abuabbass.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/omarabuabbass)** · **[ORCID](https://orcid.org/0009-0006-9438-1466)**
 
@@ -82,6 +84,7 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 
 ## Recognition
 
+- First in the 2026 IoT graduating class at Jadara University
 - First in the Proctor category of IEEEXtreme 20.0, out of 1,310 entries (2026)
 - On-site finalist with AERIS at the 13th National Technology Parade, Jordan (2026)
 - IEEE Region 8 Humanitarian Technologies Student Ambassador (2026)
@@ -89,6 +92,8 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 ## Research
 
 **[Indoor temperature transfer](https://github.com/oabuabbas/indoor-temperature-transfer-evaluation)** tests how well a temperature forecast works in homes the model has never seen. The repository includes the protocols and checks.
+
+Two more manuscripts, on household gas risk and on apartment prices, are under review at journals.
 
 <details>
 <summary>FedTwin-IoV: traffic forecasting for Irbid</summary>
