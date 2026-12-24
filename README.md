@@ -91,7 +91,7 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 
 **[Indoor temperature transfer](https://github.com/oabuabbas/indoor-temperature-transfer-evaluation)** tests how well a temperature forecast works in homes the model has never seen. The repository includes the protocols and checks.
 
-Two more manuscripts, on household gas risk and on apartment prices, are under review at journals.
+Two more manuscripts are under review at journals.
 
 <details>
 <summary>FedTwin-IoV: traffic forecasting for Irbid</summary>
