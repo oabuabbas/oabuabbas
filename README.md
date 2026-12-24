@@ -4,19 +4,6 @@ I am an IoT graduate and a master's student in data science and AI at Jadara Uni
 
 **[Portfolio](https://portfolio-omar-abuabbass.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/omarabuabbass)** · **[ORCID](https://orcid.org/0009-0006-9438-1466)**
 
-## Research
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/irbid-map-dark.svg"><img src="assets/irbid-map-light.svg" width="100%" alt="Main roads of Irbid, shaded by simulated traffic. Map data © OpenStreetMap contributors."></picture>
-
-**FedTwin-IoV** forecasts traffic in Irbid, including districts with little local history.
-
-- A digital twin of the city's main roads in Eclipse SUMO, calibrated against TomTom speed profiles
-- A federated model in PyTorch, where each district trains on its own records
-- Tests on the public PEMS04 and PEMS08 traffic datasets
-- Code and results under the MIT licence, [archived on Zenodo](https://doi.org/10.5281/zenodo.24972647)
-
-**[Indoor temperature transfer](https://github.com/oabuabbas/indoor-temperature-transfer-evaluation)** tests how well a temperature forecast works in homes the model has never seen. The repository includes the protocols and checks.
-
 ## Projects
 
 <table>
@@ -62,5 +49,23 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 - First in the Proctor category of IEEEXtreme 20.0, out of 1,310 entries (2026)
 - On-site finalist with AERIS at the 13th National Technology Parade, Jordan (2026)
 - IEEE Region 8 Humanitarian Technologies Student Ambassador (2026)
+
+## Research
+
+**[Indoor temperature transfer](https://github.com/oabuabbas/indoor-temperature-transfer-evaluation)** tests how well a temperature forecast works in homes the model has never seen. The repository includes the protocols and checks.
+
+<details>
+<summary>FedTwin-IoV: traffic forecasting for Irbid</summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/irbid-map-dark.svg"><img src="assets/irbid-map-light.svg" width="100%" alt="Main roads of Irbid, shaded by simulated traffic. Map data © OpenStreetMap contributors."></picture>
+
+FedTwin-IoV forecasts traffic in Irbid, including districts with little local history.
+
+- A digital twin of the city's main roads in Eclipse SUMO, calibrated against TomTom speed profiles
+- A federated model in PyTorch, where each district trains on its own records
+- Tests on the public PEMS04 and PEMS08 traffic datasets
+- Code and results under the MIT licence, [archived on Zenodo](https://doi.org/10.5281/zenodo.24972647)
+
+</details>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/signal-line-dark.svg"><img src="assets/signal-line-light.svg" width="100%" alt=""></picture>
