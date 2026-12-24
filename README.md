@@ -37,6 +37,8 @@ A Claude skill that writes up meetings and drafts bulletins, with a check for pe
 </tr>
 </table>
 
+**Earlier build:** [EnviroBot Explorer](https://oabuabbas.github.io/envirobot/), a small rover that reads gas, temperature and motion (2025).
+
 ## Tools
 
 - **Data and AI:** Python, PyTorch, TensorFlow, scikit-learn, pandas
