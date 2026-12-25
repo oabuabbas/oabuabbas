@@ -49,7 +49,7 @@ Two more manuscripts are under review at journals.
 <summary>More research: FedTwin-IoV, DPP.Dx44 and UPP.Ux55</summary>
 
 <p align="center">
-<a href="https://doi.org/10.5281/zenodo.24972647"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fedtwin-dark.webp"><img src="assets/card-fedtwin-light.webp" width="272" alt="FedTwin-IoV: traffic forecasting for Irbid, including districts with little local history."></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fedtwin-dark.webp"><img src="assets/card-fedtwin-light.webp" width="272" alt="FedTwin-IoV: a research study on the Internet of Vehicles (IoV)."></picture>
 <a href="https://portfolio-omar-abuabbass.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dpp-dark.webp"><img src="assets/card-dpp-light.webp" width="272" alt="DPP.Dx44: district price prediction. Interpretable machine learning research."></picture></a>
 <a href="https://portfolio-omar-abuabbass.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-upp-dark.webp"><img src="assets/card-upp-light.webp" width="272" alt="UPP.Ux55: urban price prediction, version 2. In progress."></picture></a>
 </p>
