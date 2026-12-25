@@ -41,9 +41,7 @@ I graduated first in my IoT class at Jadara University in Irbid, Jordan, and I a
 
 ## Research
 
-**[Indoor temperature transfer](https://github.com/oabuabbas/indoor-temperature-transfer-evaluation)** tests how well a temperature forecast works in homes the model has never seen. The repository includes the protocols and checks.
-
-Two more manuscripts are under review at journals.
+Two manuscripts are under review at journals. I am also working on a study of temperature forecasting for homes.
 
 <details>
 <summary>More research: FedTwin-IoV, DPP.Dx44 and UPP.Ux55</summary>
