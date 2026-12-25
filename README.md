@@ -48,19 +48,13 @@ Two more manuscripts are under review at journals.
 <details>
 <summary>More research: FedTwin-IoV, DPP.Dx44 and UPP.Ux55</summary>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/irbid-map-dark.svg"><img src="assets/irbid-map-light.svg" width="100%" alt="Main roads of Irbid, shaded by simulated traffic. Map data © OpenStreetMap contributors."></picture>
-
-FedTwin-IoV forecasts traffic in Irbid, including districts with little local history.
-
-- A digital twin of the city's main roads in Eclipse SUMO, calibrated against TomTom speed profiles
-- A federated model in PyTorch, where each district trains on its own records
-- Tests on the public PEMS04 and PEMS08 traffic datasets
-- Code and results under the MIT licence, [archived on Zenodo](https://doi.org/10.5281/zenodo.24972647)
-
 <p align="center">
+<a href="https://doi.org/10.5281/zenodo.24972647"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fedtwin-dark.webp"><img src="assets/card-fedtwin-light.webp" width="272" alt="FedTwin-IoV: traffic forecasting for Irbid, including districts with little local history."></picture></a>
 <a href="https://portfolio-omar-abuabbass.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dpp-dark.webp"><img src="assets/card-dpp-light.webp" width="272" alt="DPP.Dx44: district price prediction. Interpretable machine learning research."></picture></a>
 <a href="https://portfolio-omar-abuabbass.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-upp-dark.webp"><img src="assets/card-upp-light.webp" width="272" alt="UPP.Ux55: urban price prediction, version 2. In progress."></picture></a>
 </p>
+
+<p align="center"><sub>Map data © OpenStreetMap contributors. Simulated traffic.</sub></p>
 
 </details>
 
