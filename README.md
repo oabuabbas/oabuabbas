@@ -9,7 +9,7 @@ I graduated first in my IoT class at Jadara University in Irbid, Jordan, and I a
 <p align="center">
 <a href="https://oabuabbas.github.io/aeris/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aeris-dark.webp"><img src="assets/card-aeris-light.webp" width="272" alt="AERIS: gas risk forecasting for smart homes. Team leader, graded 96/100."></picture></a>
 <a href="https://oabuabbas.github.io/petraguide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-petraguide-dark.webp"><img src="assets/card-petraguide-light.webp" width="272" alt="PetraGuide 2076: a robot that recognises landmarks and answers visitors' questions. The picture is a concept."></picture></a>
-<a href="https://portfolio-omar-abuabbass.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apps-dark.webp"><img src="assets/card-apps-light.webp" width="272" alt="Android apps and games: six products on Google Play that I designed, built and published."></picture></a>
+<a href="https://portfolio-omar-abuabbass.vercel.app/#studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-apps-dark.webp"><img src="assets/card-apps-light.webp" width="272" alt="Android apps and games: six products on Google Play that I designed, built and published."></picture></a>
 <a href="https://oabuabbas.github.io/osta/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-osta-dark.webp"><img src="assets/card-osta-light.webp" width="272" alt="OSTA: a home services marketplace in Arabic and English."></picture></a>
 <a href="https://oabuabbas.github.io/ras-innovation-platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ras-dark.webp"><img src="assets/card-ras-light.webp" width="272" alt="RAS Innovation Platform: certificates that anyone can verify, event posts and competitions."></picture></a>
 <a href="https://oabuabbas.github.io/odoo-erp-cases/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-odoo-dark.webp"><img src="assets/card-odoo-light.webp" width="272" alt="Odoo ERP: six business cases in a training environment."></picture></a>
@@ -48,8 +48,8 @@ Two manuscripts are under review at journals. I am also working on a study of te
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-fedtwin-dark.webp"><img src="assets/card-fedtwin-light.webp" width="272" alt="FedTwin-IoV: a research study on the Internet of Vehicles (IoV)."></picture>
-<a href="https://portfolio-omar-abuabbass.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dpp-dark.webp"><img src="assets/card-dpp-light.webp" width="272" alt="DPP.Dx44: district price prediction. Interpretable machine learning research."></picture></a>
-<a href="https://portfolio-omar-abuabbass.vercel.app/#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-upp-dark.webp"><img src="assets/card-upp-light.webp" width="272" alt="UPP.Ux55: urban price prediction, version 2. In progress."></picture></a>
+<a href="https://portfolio-omar-abuabbass.vercel.app/#project-dpp-dx44"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dpp-dark.webp"><img src="assets/card-dpp-light.webp" width="272" alt="DPP.Dx44: district price prediction. Interpretable machine learning research."></picture></a>
+<a href="https://portfolio-omar-abuabbass.vercel.app/#project-upp-ux55"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-upp-dark.webp"><img src="assets/card-upp-light.webp" width="272" alt="UPP.Ux55: urban price prediction, version 2. In progress."></picture></a>
 </p>
 
 <p align="center"><sub>Map data © OpenStreetMap contributors. Simulated traffic.</sub></p>
